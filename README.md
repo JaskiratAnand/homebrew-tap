@@ -6,4 +6,4 @@ Homebrew casks maintained by Jaskirat Anand.
 
 | App | Description | Platforms |
 |---|---|---|
-| KeyVault | Zero-knowledge, local-first password manager workspace | macOS, Apple Silicon and Intel |
+| KeyVault | Zero-knowledge, local-first password manager workspace | macOS, Apple Silicon |
