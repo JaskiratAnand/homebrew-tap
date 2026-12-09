@@ -11,10 +11,10 @@ cask "keyvault" do
 
   app "KeyVault.app"
 
-  postflight do
-    system_command "xattr",
-                   args: ["-cr", "#{appdir}/KeyVault.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-cr", "{{appdir}}/KeyVault.app"],
+        sudo: false
   end
 
   zap trash: [
