@@ -7,3 +7,4 @@ Homebrew casks maintained by Jaskirat Anand.
 | App | Description | Platforms |
 |---|---|---|
 | KeyVault | Zero-knowledge, local-first password manager workspace | macOS, Apple Silicon |
+| Remote Workspace | Edit files on remote servers over SFTP with verified uploads | macOS 13 or later, Apple Silicon and Intel |
