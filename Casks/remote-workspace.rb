@@ -1,9 +1,9 @@
 cask "remote-workspace" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.1.0-alpha"
-  sha256 arm:   "15fbf8d2782410c232c6e1505e37f3ac69e589776ccce103496d4b95a1baced2",
-         intel: "9c539660314dbb0937ab780a12912b1966d9afd5f6ccb57e57455a7c400bc12d"
+  version "0.1.2-alpha"
+  sha256 arm:   "6ed091c83473d7e6d8529f69781f283a694b35f548b94f7ca55752da988faf0a",
+         intel: "9aee0b9883c24344e3adc18cbd78b1085569656b81ca34501183cbfc6341939b"
 
   url "https://github.com/JaskiratAnand/homebrew-tap/releases/download/remote-workspace-v#{version}/Remote-Workspace-#{version}-macos-#{arch}.dmg"
   name "Remote Workspace"
