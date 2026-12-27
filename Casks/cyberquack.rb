@@ -1,4 +1,4 @@
-cask "remote-workspace" do
+cask "cyberquack" do
   arch arm: "apple-silicon", intel: "intel"
 
   version "0.2.0"
@@ -6,6 +6,7 @@ cask "remote-workspace" do
          intel: "f040deb09e50aeaea511ac24cf53f5ac307b77d62cbdf668bcd25e92a4572fd2"
 
   url "https://github.com/JaskiratAnand/homebrew-tap/releases/download/remote-workspace-v#{version}/Remote-Workspace-#{version}-macos-#{arch}.dmg"
+  name "CyberQuack"
   name "Remote Workspace"
   desc "Edit files on remote servers over SFTP with verified uploads"
   homepage "https://github.com/JaskiratAnand/homebrew-tap"
