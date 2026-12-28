@@ -1,9 +1,9 @@
 cask "cyberquack" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.2.2-alpha"
-  sha256 arm:   "cb8133724732fe9f51a94c397e552069026bf068751201c11c37235e1df8d588",
-         intel: "b671a6df865c91716455484b7f2a528fdebad87e336164c1a0543f5561cfd5d3"
+  version "0.2.3-alpha"
+  sha256 arm:   "1e954a138e6285d515251c0bdee3559194afaf07e9f517677a2733439f814197",
+         intel: "ff2733d866ac44d32873ea5f59e8688e79cac7cf4bb0cc91e46d860a84f535dd"
 
   url "https://github.com/JaskiratAnand/cyberquack/releases/download/v#{version}/CyberQuack-#{version}-macos-#{arch}.dmg"
   name "CyberQuack"
