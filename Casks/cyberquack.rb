@@ -5,10 +5,10 @@ cask "cyberquack" do
   sha256 arm:   "cb8133724732fe9f51a94c397e552069026bf068751201c11c37235e1df8d588",
          intel: "b671a6df865c91716455484b7f2a528fdebad87e336164c1a0543f5561cfd5d3"
 
-  url "https://github.com/JaskiratAnand/homebrew-tap/releases/download/cyberquack-v#{version}/CyberQuack-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/JaskiratAnand/cyberquack/releases/download/v#{version}/CyberQuack-#{version}-macos-#{arch}.dmg"
   name "CyberQuack"
   desc "Edit files on remote servers over SFTP with verified uploads"
-  homepage "https://github.com/JaskiratAnand/homebrew-tap"
+  homepage "https://github.com/JaskiratAnand/cyberquack"
 
   depends_on macos: :ventura
 

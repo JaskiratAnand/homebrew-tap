@@ -2,9 +2,14 @@
 
 Homebrew casks maintained by Jaskirat Anand.
 
-## Available apps
+| App | Description | Platforms | Install |
+|---|---|---|---|
+| KeyVault | Zero-knowledge, local-first password manager workspace | macOS, Apple Silicon | `brew install --cask JaskiratAnand/tap/keyvault` |
+| [CyberQuack](https://github.com/JaskiratAnand/cyberquack) | Edit files on remote servers over SFTP with verified uploads | macOS 13 or later, Apple Silicon and Intel | `brew install --cask JaskiratAnand/tap/cyberquack` |
 
-| App | Description | Platforms |
-|---|---|---|
-| KeyVault | Zero-knowledge, local-first password manager workspace | macOS, Apple Silicon |
-| CyberQuack (Remote Workspace up to 0.2.0) | Edit files on remote servers over SFTP with verified uploads | macOS 13 or later, Apple Silicon and Intel |
+To update an app, run `brew update`, then `brew upgrade --cask cyberquack` (or
+`keyvault`).
+
+CyberQuack was called Remote Workspace up to version 0.2.0. Homebrew moves that
+install to the new name when you upgrade. Disk images and older versions are in
+the [CyberQuack releases](https://github.com/JaskiratAnand/cyberquack/releases).
